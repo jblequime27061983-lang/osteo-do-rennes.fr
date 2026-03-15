@@ -1,0 +1,65 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+/* Sophie Guerin Ostéopathe - Custom Styles */
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', 'Georgia', serif;
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #7DB8CC, #F5A6BD);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-bleu {
+    background: linear-gradient(135deg, #7DB8CC, #5A9DB5);
+  }
+
+  .gradient-rose {
+    background: linear-gradient(135deg, #F5A6BD, #E88BA3);
+  }
+
+  .gradient-accent {
+    background: linear-gradient(135deg, #9B7EBD, #7DB8CC);
+  }
+}
+
+@layer components {
+  .card-hover {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  .card-hover:hover {
+    @apply -translate-y-2 shadow-xl;
+  }
+
+  @keyframes floatBounce {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  .animate-float {
+    animation: floatBounce 3s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0% {
+      box-shadow: 0 6px 16px rgba(125, 184, 204, 0.3);
+    }
+    50% {
+      box-shadow: 0 10px 32px rgba(125, 184, 204, 0.5);
+    }
+    100% {
+      box-shadow: 0 6px 16px rgba(125, 184, 204, 0.3);
+    }
+  }
+}

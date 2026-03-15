@@ -1,0 +1,38 @@
+[
+  {
+    "initials": "H.R.",
+    "text": "Une ostéopathe exceptionnelle ! Sophie est d'une douceur et d'une écoute rares. Chaque séance est un vrai moment de recentrage et de bien-être. Son approche est à la fois précise, ultra professionnelle, bienveillante et profondément humaine. Une combinaison rare !",
+    "stars": 5,
+    "gradient": "bg-gradient-to-br from-[#7DB8CC] to-[#5A9DB5]"
+  },
+  {
+    "initials": "S.M.",
+    "text": "J'ai rencontré Sophie pendant ma grossesse et l'ai vue plusieurs fois depuis (après l'accouchement puis suite à une chute), j'ai toujours été très satisfaite. Sophie ne fait pas craquer, douce et humaine et très professionnelle. Ses explications après la séance sont très appréciées. Je recommande vivement.",
+    "stars": 5,
+    "gradient": "bg-gradient-to-br from-[#F5A6BD] to-[#E895AA]"
+  },
+  {
+    "initials": "C.B.",
+    "text": "C'est toujours avec plaisir que je fais appel à Madame Guérin, qui est très gentille, et à l'écoute de nos besoins. Elle m'a aidé à soulager mes maux de dos. Avec mon conjoint, nous avions aussi pris une séance pour notre bébé de quelques mois qui avait des blocages au niveau du thorax et qui avait tendance à tourner la tête toujours du même côté. La séance a été très bénéfique et les effets visibles rapidement : plus de mobilité au niveau de sa tête. On l'a senti détendu et surtout mieux dans son petit corps. Je la recommande sans hésiter !",
+    "stars": 5,
+    "gradient": "bg-gradient-to-br from-[#9B7EBD] to-[#8A6DAC]"
+  },
+  {
+    "initials": "M.",
+    "text": "Merci Sophie pour la qualité de tes soins qui sont toujours justes et respectueux des douleurs. Au delà de ton acuité technique, point essentiel pour moi : ta capacité d'écoute, ton engagement vis à vis de tes patients. Ta qualité d'être nous apporte réconfort et soutien.",
+    "stars": 5,
+    "gradient": "bg-gradient-to-br from-[#7DB8CC] to-[#5A9DB5]"
+  },
+  {
+    "initials": "A.R.",
+    "text": "En plein préparatifs de déménagement, un lumbago. En deux séances, Sophie Guérin a su me remettre sur pied. Ses doigts experts ont fait des miracles sur la prise en charge de cette douleur et de ce blocage de mon dos. Merci beaucoup pour votre écoute, le rendez vous rapide et aussi efficace.",
+    "stars": 5,
+    "gradient": "bg-gradient-to-br from-[#F5A6BD] to-[#E895AA]"
+  },
+  {
+    "initials": "Y.S.",
+    "text": "C'est la meilleure :-) ! Compétente, très douce, elle réalise un travail de précision et créée un lien avec ses patients. Elle prend le temps dans ce qu'elle fait et puis surtout le plus important c'est que vous ne partez jamais de son cabinet en étant déçu de la séance. Je la recommande fortement !",
+    "stars": 5,
+    "gradient": "bg-gradient-to-br from-[#9B7EBD] to-[#8A6DAC]"
+  }
+]
